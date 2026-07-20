@@ -3,7 +3,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:obtainium/providers/web_view_theme_bridge.dart';
 
 void main() {
-  const channel = MethodChannel('dev.imranr.obtainium/web_view_theme');
+  const channel = MethodChannel(
+    'io.qzz.deminearchiver.materium/web_view_theme',
+  );
 
   testWidgets('sends the requested brightness to the platform', (tester) async {
     final calls = <MethodCall>[];
